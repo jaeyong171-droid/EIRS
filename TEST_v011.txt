@@ -1,0 +1,15 @@
+Conservation / current direction: -1 PASS 3.6095925956498567
+Conservation / current direction: 0 PASS 3.7000000000000006
+Conservation / current direction: 1 PASS 3.788631084565375
+Conservation / current direction: 3 PASS 3.941379496666805
+upper voltage cutoff PASS 211.015625
+lower voltage cutoff PASS 190.0390625
+mesh/time [np.float64(3.844345620977303), np.float64(3.843858154911712), np.float64(3.843736608579511)] delta mV 0.12154633220085032
+OCP table PASS
+        parameter  multiplier  log10_multiplier
+positive.j0_mAcm3    1.499928           0.17607
+              curve    role  current_mAcm2  baseline_RMSE_mV  RMSE_mV   MAE_mV  bias_mV status
+  synthetic_train_1   train            1.0         10.633641 0.156663 0.134660 0.000576     ok
+synthetic_holdout_2 holdout            2.0         17.599522 0.249070 0.201192 0.078639     ok
+Duplicate holdout rejected: Identical training and holdout curve detected
+PASS
